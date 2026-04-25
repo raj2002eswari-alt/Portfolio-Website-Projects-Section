@@ -1,0 +1,40 @@
+.Portfolio-Website-Projects-page {
+    background-color: #3e4c59;
+}
+.Portfolio-info {
+    font-family: "Roboto";
+    font-size: 25px;
+    color: #cced00;
+    font-weight: bold;
+}
+.Projects-info {
+    font-family: "Roboto";
+    font-size: 40px;
+    color: #ffffff;
+    font-weight: bold;
+}
+.projects-container {
+    background-color: #323f4b;
+    border-radius: 16px;
+}
+.web-design {
+    font-family: "Roboto";
+    font-size: 12px;
+    color: #9aa5b1;
+}
+.hotel-name {
+    font-family: "Roboto";
+    font-size: 22px;
+    color: #ffffff;
+}
+.hotel-info {
+    font-family: "Roboto";
+    font-size: 18px;
+    color: #9aa5b1;
+}
+.direction-show {
+    color: #cced00;
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: 500;
+}
